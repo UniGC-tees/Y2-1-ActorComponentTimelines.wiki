@@ -14,4 +14,5 @@ You can use custom logic to change whatever you need the gaps in updates to be a
 
 <img width="732" height="463" alt="image" src="https://github.com/user-attachments/assets/03d29bd1-38cd-4f12-a1f7-70ba831013c9" />
 
- > [!NOTE] When updating the time between updates while the timeline is playing, the change will come into effect after the next schedualed tick/update of the timeline.
+ > [!NOTE]
+ > When updating the time between updates while the timeline is playing, the change will come into effect after the next scheduled update.
