@@ -3,7 +3,7 @@ To use curves instead of just keyframes, you will need to create a "CurveFloat" 
 
 <img width="333" height="175" alt="image" src="https://github.com/user-attachments/assets/5ed19b62-c6ba-4e86-82ca-957d456277d5" />
 
-Here you can create your curve, it must start from 0 seconds.
+Here you can create your curve. It must start from 0 seconds but can be as long as you like.
 
 <img width="362" height="231" alt="image" src="https://github.com/user-attachments/assets/2f59bc76-6c40-4ed3-8486-e3e3e00e3781" />
 
