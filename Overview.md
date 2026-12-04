@@ -3,7 +3,7 @@
 - doesnt require ticking each frame
 - keyframes editable at runtime
 
-#### Most parameters can be used intuitively as they are similar, if not the same as [Unreal's Timelines](https://dev.epicgames.com/documentation/unreal-engine/timelines-in-unreal-engine), so only differences will be covered here.
+**Most parameters can be used intuitively as they are similar, if not the same as [Unreal's Timelines](https://dev.epicgames.com/documentation/unreal-engine/timelines-in-unreal-engine), so only differences will be covered here.**
 
 # Keyframes
 <img width="388" height="483" alt="image" src="https://github.com/user-attachments/assets/f4a708e4-2e85-4772-908c-4fd31768329a" />
