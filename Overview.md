@@ -28,3 +28,8 @@ Once again the offical one can't even do this, being forced to tick every frame.
 <img width="337" height="189" alt="image" src="https://github.com/user-attachments/assets/a515a813-8a18-48d4-9169-7895ae115e1e" />
 
 Each layer of usability is encapsulated within the next, meaning for situations that don't require keyframes or even don't require the tracking of time at all don't have to incude them.
+
+# Curve Support
+<img width="235" height="132" alt="image" src="https://github.com/user-attachments/assets/eb3155dd-01d8-4ac8-9db0-2e83b66d2cc4" />
+
+If you would rather use a curve for ease of use or smoothing, you can do so, just note that at runtime, like in Unreal's timelines, you will only be able to swap between user pre-defined curves.
